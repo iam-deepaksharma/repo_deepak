@@ -1,4 +1,4 @@
-name: validate
+name: Lab
 on:
   push:
     branches:
